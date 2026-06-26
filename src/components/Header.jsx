@@ -10,7 +10,7 @@ export default function Header() {
       <nav>
         <NavLink
           to="/"
-          style={({ isActive }) => ({
+          className={({ isActive }) => ({
             fontWeight: isActive ? "bold" : "normal",
           })}
         >
@@ -18,7 +18,7 @@ export default function Header() {
         </NavLink>{" "}
         <NavLink
           to="/posts"
-          style={({ isActive }) => ({
+          className={({ isActive }) => ({
             fontWeight: isActive ? "bold" : "normal",
           })}
         >
@@ -26,15 +26,13 @@ export default function Header() {
         </NavLink>{" "}
         <NavLink
           to="/posts/new"
-          style={({ isActive }) => ({
+          className={({ isActive }) => ({
             fontWeight: isActive ? "bold" : "normal",
           })}
         >
           Write
         </NavLink>
       </nav>
-
-      <hr />
     </header>
   );
 }
